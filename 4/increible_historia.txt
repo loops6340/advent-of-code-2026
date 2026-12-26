@@ -1,0 +1,25 @@
+Bueno.......
+
+Este fue el día donde simplemente me di cuenta de lo mucho que me faltaba saber sobre algoritmos, en general fue un golpe
+de realidad muy duro.
+
+Terminé haciendo la parte 1 de este problema de 3 formas distintas debido a las 2 primeras eran horriblemente lentas
+al momento de aplicarlas a la parte 2 (dicha parte solo consistía en hacer lo mismo de la primera pero con un input
+astronómicamente más largo que el anterior)
+
+La primera forma es lost media... pero fue hecha con permutaciones, y al saber ya eso, se puede saber que fue horriblemente
+lenta.
+
+la segunda forma fue creando un "árbol" con las distintas posibilidades compatibles con el patrón solicitado, descartando rápidamente
+las que no lo eran, la cosa es que........ estas posibilidades se hacian cada vez más grandes dependiendo de la longitud
+del codigo de barras, así que fue una decepción muy épica saber que demoraría siglos en detectar un patrón compatible con un input de
+1000 caracteres de longitud...
+
+La tercera forma se me ocurrió en el baño XD, bueno, de hecho parece no tan complicada a comparación de la segunda, pero requería de
+analizar el como se pueden detectar los patrones en un código de barras dependiendo de la longitud del patrón resultante, por ejemplo,
+si el patrón tiene 3 letras, en el código de barras, la letra en la posición 3 será la misma que en la posición 0, osea que cada 3 letras
+la primera letra del patrón se repetirá, cada 4 letras la segunda letra del patrón se repetirá, y así, esto quiere decir que podemos analizar
+estos saltos de letra hasta darnos cuenta de que el patrón es compatible con nuestro código de barras. Esta solución es bastante eficiente
+debido a que es absurdamente rápida en descartar los posibles patrones no compatibles :D
+
+Nota: borré el primer algoritmo debido a que ni yo lo entendía... además que era demasiado malo
